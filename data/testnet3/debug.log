@@ -1,0 +1,121 @@
+
+
+
+
+
+2026-02-24T06:22:15Z Bitcoin Core version v24.0.1 (release build)
+2026-02-24T06:22:15Z Using the 'arm_shani(1way,2way)' SHA256 implementation
+2026-02-24T06:22:15Z Default data directory /home/bitcoin/.bitcoin
+2026-02-24T06:22:15Z Using data directory /home/bitcoin/.bitcoin/testnet3
+2026-02-24T06:22:15Z Config file: /home/bitcoin/.bitcoin/bitcoin.conf (not found, skipping)
+2026-02-24T06:22:15Z Command-line arg: datadir="/home/bitcoin/.bitcoin"
+2026-02-24T06:22:15Z Command-line arg: printtoconsole=""
+2026-02-24T06:22:15Z Command-line arg: rpcallowip="0.0.0.0/0"
+2026-02-24T06:22:15Z Command-line arg: rpcbind=****
+2026-02-24T06:22:15Z Command-line arg: rpcpassword=****
+2026-02-24T06:22:15Z Command-line arg: rpcuser=****
+2026-02-24T06:22:15Z Command-line arg: server="1"
+2026-02-24T06:22:15Z Command-line arg: testnet="1"
+2026-02-24T06:22:15Z Using at most 125 automatic connections (1048576 file descriptors available)
+2026-02-24T06:22:15Z Using 16 MiB out of 16 MiB requested for signature cache, able to store 524288 elements
+2026-02-24T06:22:15Z Using 16 MiB out of 16 MiB requested for script execution cache, able to store 524288 elements
+2026-02-24T06:22:15Z Script verification uses 7 additional threads
+2026-02-24T06:22:15Z scheduler thread start
+2026-02-24T06:22:15Z WARNING: the RPC server is not safe to expose to untrusted networks such as the public internet
+2026-02-24T06:22:15Z [http] creating work queue of depth 16
+2026-02-24T06:22:15Z Config options rpcuser and rpcpassword will soon be deprecated. Locally-run instances may remove rpcuser to use cookie-based auth, or may be replaced with rpcauth. Please see share/rpcauth for rpcauth auth generation.
+2026-02-24T06:22:15Z [http] starting 4 worker threads
+2026-02-24T06:22:15Z Using wallet directory /home/bitcoin/.bitcoin/testnet3/wallets
+2026-02-24T06:22:15Z init message: Verifying wallet(s)…
+2026-02-24T06:22:15Z Using /16 prefix for IP bucketing
+2026-02-24T06:22:15Z init message: Loading P2P addresses…
+2026-02-24T06:22:15Z Creating peers.dat because the file was not found ("/home/bitcoin/.bitcoin/testnet3/peers.dat")
+2026-02-24T06:22:15Z init message: Loading banlist…
+2026-02-24T06:22:15Z Recreating the banlist database
+2026-02-24T06:22:15Z SetNetworkActive: true
+2026-02-24T06:22:15Z Failed to read fee estimates from /home/bitcoin/.bitcoin/testnet3/fee_estimates.dat. Continue anyway.
+2026-02-24T06:22:15Z Cache configuration:
+2026-02-24T06:22:15Z * Using 2.0 MiB for block index database
+2026-02-24T06:22:15Z * Using 8.0 MiB for chain state database
+2026-02-24T06:22:15Z * Using 440.0 MiB for in-memory UTXO set (plus up to 286.1 MiB of unused mempool space)
+2026-02-24T06:22:15Z init message: Loading block index…
+2026-02-24T06:22:15Z Assuming ancestors of block 0000000000000004877fa2d36316398528de4f347df2f8a96f76613a298ce060 have valid signatures.
+2026-02-24T06:22:15Z Setting nMinimumChainWork=00000000000000000000000000000000000000000000076f6e7cbd0beade5d20
+2026-02-24T06:22:15Z Switching active chainstate to Chainstate [ibd] @ height -1 (null)
+2026-02-24T06:22:15Z Opening LevelDB in /home/bitcoin/.bitcoin/testnet3/blocks/index
+2026-02-24T06:22:15Z Opened LevelDB successfully
+2026-02-24T06:22:15Z Using obfuscation key for /home/bitcoin/.bitcoin/testnet3/blocks/index: 0000000000000000
+2026-02-24T06:22:15Z LoadBlockIndexDB: last block file = 0
+2026-02-24T06:22:15Z LoadBlockIndexDB: last block file info: CBlockFileInfo(blocks=0, size=0, heights=0...0, time=1970-01-01...1970-01-01)
+2026-02-24T06:22:15Z Checking all blk files are present...
+2026-02-24T06:22:15Z Initializing databases...
+2026-02-24T06:22:15Z Opening LevelDB in /home/bitcoin/.bitcoin/testnet3/chainstate
+2026-02-24T06:22:15Z Opened LevelDB successfully
+2026-02-24T06:22:15Z Wrote new obfuscate key for /home/bitcoin/.bitcoin/testnet3/chainstate: 25171f6b1c6525db
+2026-02-24T06:22:15Z Using obfuscation key for /home/bitcoin/.bitcoin/testnet3/chainstate: 25171f6b1c6525db
+2026-02-24T06:22:15Z init message: Verifying blocks…
+2026-02-24T06:22:15Z  block index              19ms
+2026-02-24T06:22:15Z Setting NODE_NETWORK on non-prune mode
+2026-02-24T06:22:15Z loadblk thread start
+2026-02-24T06:22:15Z UpdateTip: new best=000000000933ea01ad0ee984209779baaec3ced90fa3f408719526f8d77f4943 height=0 version=0x00000001 log2_work=32.000022 tx=1 date='2011-02-02T23:16:42Z' progress=0.000000 cache=0.0MiB(0txo)
+2026-02-24T06:22:15Z block tree size = 1
+2026-02-24T06:22:15Z nBestHeight = 0
+2026-02-24T06:22:15Z torcontrol thread start
+2026-02-24T06:22:15Z Bound to 127.0.0.1:18334
+2026-02-24T06:22:15Z Failed to open mempool file from disk. Continuing anyway.
+2026-02-24T06:22:15Z loadblk thread exit
+2026-02-24T06:22:15Z Bound to [::]:18333
+2026-02-24T06:22:15Z Bound to 0.0.0.0:18333
+2026-02-24T06:22:15Z 0 block-relay-only anchors will be tried for connections.
+2026-02-24T06:22:15Z init message: Starting network threads…
+2026-02-24T06:22:15Z net thread start
+2026-02-24T06:22:15Z addcon thread start
+2026-02-24T06:22:15Z opencon thread start
+2026-02-24T06:22:15Z init message: Done loading
+2026-02-24T06:22:15Z msghand thread start
+2026-02-24T06:22:15Z dnsseed thread start
+2026-02-24T06:22:15Z Loading addresses from DNS seed seed.testnet.bitcoin.sprovoost.nl.
+2026-02-24T06:22:17Z Loading addresses from DNS seed testnet-seed.bluematt.me.
+2026-02-24T06:22:17Z Loading addresses from DNS seed testnet-seed.bitcoin.jonasschnelli.ch.
+2026-02-24T06:22:18Z New outbound peer connected: version: 70016, blocks=4842231, peer=1 (outbound-full-relay)
+2026-02-24T06:22:19Z Loading addresses from DNS seed seed.tbtc.petertodd.org.
+2026-02-24T06:22:19Z Pre-synchronizing blockheaders, height: 2000 (~0.28%)
+2026-02-24T06:22:19Z 69 addresses found from DNS seeds
+2026-02-24T06:22:19Z dnsseed thread exit
+2026-02-24T06:22:19Z Pre-synchronizing blockheaders, height: 4000 (~0.55%)
+2026-02-24T06:22:21Z Pre-synchronizing blockheaders, height: 6000 (~0.82%)
+2026-02-24T06:22:22Z Pre-synchronizing blockheaders, height: 8000 (~1.09%)
+2026-02-24T06:22:23Z Pre-synchronizing blockheaders, height: 10000 (~1.36%)
+2026-02-24T06:22:24Z Pre-synchronizing blockheaders, height: 12000 (~1.63%)
+2026-02-24T06:22:24Z Pre-synchronizing blockheaders, height: 14000 (~1.90%)
+2026-02-24T06:22:25Z Pre-synchronizing blockheaders, height: 16000 (~2.17%)
+2026-02-24T06:22:25Z Pre-synchronizing blockheaders, height: 18000 (~2.46%)
+2026-02-24T06:22:26Z Pre-synchronizing blockheaders, height: 20000 (~2.73%)
+2026-02-24T06:22:27Z Pre-synchronizing blockheaders, height: 22000 (~3.01%)
+2026-02-24T06:22:28Z Pre-synchronizing blockheaders, height: 24000 (~3.28%)
+2026-02-24T06:22:29Z Pre-synchronizing blockheaders, height: 26000 (~3.55%)
+2026-02-24T06:22:30Z Pre-synchronizing blockheaders, height: 28000 (~3.82%)
+2026-02-24T06:22:30Z Pre-synchronizing blockheaders, height: 30000 (~4.08%)
+2026-02-24T06:22:31Z Pre-synchronizing blockheaders, height: 32000 (~4.34%)
+2026-02-24T06:22:32Z Pre-synchronizing blockheaders, height: 34000 (~4.63%)
+2026-02-24T06:22:33Z Pre-synchronizing blockheaders, height: 36000 (~4.90%)
+2026-02-24T06:22:33Z New outbound peer connected: version: 70016, blocks=4842231, peer=2 (outbound-full-relay)
+2026-02-24T06:22:35Z Pre-synchronizing blockheaders, height: 38000 (~5.17%)
+2026-02-24T06:22:36Z Pre-synchronizing blockheaders, height: 40000 (~5.45%)
+2026-02-24T06:22:37Z Pre-synchronizing blockheaders, height: 42000 (~5.71%)
+2026-02-24T06:22:39Z Pre-synchronizing blockheaders, height: 44000 (~5.97%)
+2026-02-24T06:22:40Z Pre-synchronizing blockheaders, height: 46000 (~6.24%)
+2026-02-24T06:22:41Z Pre-synchronizing blockheaders, height: 48000 (~6.52%)
+2026-02-24T06:22:42Z tor: Thread interrupt
+2026-02-24T06:22:42Z Shutdown: In progress...
+2026-02-24T06:22:42Z torcontrol thread exit
+2026-02-24T06:22:42Z addcon thread exit
+2026-02-24T06:22:42Z net thread exit
+2026-02-24T06:22:42Z msghand thread exit
+2026-02-24T06:22:42Z opencon thread exit
+2026-02-24T06:22:42Z DumpAnchors: Flush 0 outbound block-relay-only peer addresses to anchors.dat started
+2026-02-24T06:22:42Z DumpAnchors: Flush 0 outbound block-relay-only peer addresses to anchors.dat completed (0.00s)
+2026-02-24T06:22:42Z scheduler thread exit
+2026-02-24T06:22:42Z Writing 0 unbroadcast transactions to disk.
+2026-02-24T06:22:42Z Dumped mempool: 3.792e-06s to copy, 0.00304483s to dump
+2026-02-24T06:22:42Z Shutdown: done

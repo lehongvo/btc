@@ -1,0 +1,25 @@
+services:
+  bitcoin-testnet:
+    image: ruimarinho/bitcoin-core:latest
+    container_name: btc-testnet
+    restart: unless-stopped
+    ports:
+      - "18332:18332"
+      - "18333:18333"
+    volumes:
+      - bitcoin-data:/home/bitcoin/.bitcoin
+      - ./bitcoin.conf:/home/bitcoin/.bitcoin/bitcoin.conf
+    command:
+      -printtoconsole
+      -testnet=1
+      -txindex=1
+      -server=1
+      -rpcuser=bitcointestnet
+      -rpcpassword=123456789
+      -rpcallowip=0.0.0.0/0
+      -rpcbind=0.0.0.0
+      -fallbackfee=0.0002
+      -deprecatedrpc=create_bdb
+
+volumes:
+  bitcoin-data:
